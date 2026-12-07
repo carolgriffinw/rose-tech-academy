@@ -176,3 +176,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (link.getAttribute('href') === path) link.setAttribute('aria-current', 'page');
   });
 });
+
+// ---- Auto-update Copyright Year ----
+document.addEventListener('DOMContentLoaded', () => {
+  const year = new Date().getFullYear();
+  document.querySelectorAll('.footer-year').forEach(el => {
+    if (year > 2026) el.textContent = year;
+  });
+});
