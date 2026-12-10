@@ -54,6 +54,35 @@
   }, { passive: true });
 })();
 
+// ---- Desktop Learning Paths Dropdown ----
+document.addEventListener('DOMContentLoaded', () => {
+  const dropdown = document.querySelector('.nav-item-dropdown');
+  const toggle = dropdown?.querySelector('.nav-dropdown-toggle');
+  if (!toggle) return;
+
+  function syncExpanded(focused = dropdown.matches(':focus-within')) {
+    const active = dropdown.matches(':hover') || focused;
+    if (!active) dropdown.classList.remove('is-dismissed');
+    toggle.setAttribute('aria-expanded', String(active && !dropdown.classList.contains('is-dismissed')));
+  }
+
+  dropdown.addEventListener('mouseenter', () => syncExpanded());
+  dropdown.addEventListener('mouseleave', () => syncExpanded());
+  dropdown.addEventListener('focusin', (event) => {
+    if (!dropdown.contains(event.relatedTarget)) dropdown.classList.remove('is-dismissed');
+    syncExpanded(true);
+  });
+  dropdown.addEventListener('focusout', (event) => syncExpanded(dropdown.contains(event.relatedTarget)));
+  dropdown.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || toggle.getAttribute('aria-expanded') !== 'true') return;
+    event.preventDefault();
+    dropdown.classList.add('is-dismissed');
+    toggle.focus();
+    syncExpanded();
+  });
+  syncExpanded();
+});
+
 // ---- Mobile Menu Toggle ----
 document.addEventListener('DOMContentLoaded', () => {
   const menuBtn = document.querySelector('[data-menu-toggle]');

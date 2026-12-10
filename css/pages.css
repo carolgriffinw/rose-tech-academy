@@ -953,7 +953,7 @@
 }
 
 .founder-section h1,
-.rosie-section h1 {
+.rosie-section h2 {
   font-family: var(--font-display);
   font-size: var(--text-2xl);
   font-weight: 800;

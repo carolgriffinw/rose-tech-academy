@@ -1,11 +1,6 @@
 # Documents
 
-Upload documents (PDF, DOCX, XLSX, PPTX, ZIP, etc.) to this folder and they will
-automatically appear on the Resources page (resources.html).
-
-How to upload on GitHub.com:
-1. Open this `documents` folder in the repository.
-2. Click "Add file" → "Upload files".
-3. Drag your files in and click "Commit changes".
-
-The site redeploys automatically in about a minute. This README is hidden from the list.
+To publish a download, add the file to this folder and add a descriptive link
+to it in the document list in [`resources.html`](../resources.html). Use a
+relative URL and the `download` attribute so the link works without JavaScript
+or a third-party API.

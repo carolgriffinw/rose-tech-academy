@@ -124,8 +124,7 @@
   transition: transform var(--transition-interactive);
 }
 
-.nav-item-dropdown:hover .nav-dropdown-caret,
-.nav-item-dropdown:focus-within .nav-dropdown-caret {
+.nav-item-dropdown:not(.is-dismissed):is(:hover, :focus-within) .nav-dropdown-caret {
   transform: rotate(180deg);
 }
 
@@ -157,8 +156,7 @@
   height: 8px;
 }
 
-.nav-item-dropdown:hover .nav-dropdown,
-.nav-item-dropdown:focus-within .nav-dropdown {
+.nav-item-dropdown:not(.is-dismissed):is(:hover, :focus-within) .nav-dropdown {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);

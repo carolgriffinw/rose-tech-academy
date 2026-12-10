@@ -61,11 +61,11 @@
         <li><a href="./" class="nav-link">Home</a></li>
         <li><a href="about.html" class="nav-link">About</a></li>
         <li class="nav-item-dropdown">
-          <a href="learning-paths.html" class="nav-link nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          <a href="learning-paths.html" class="nav-link nav-dropdown-toggle" aria-controls="desktop-learning-paths">
             ROSE Learning Paths
             <svg class="nav-dropdown-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
           </a>
-          <ul class="nav-dropdown" role="list">
+          <ul class="nav-dropdown" id="desktop-learning-paths" role="list">
             <li><a href="learning-paths.html" class="nav-dropdown-link nav-dropdown-link--all">All Learning Paths</a></li>
             <li><a href="path-artificial-intelligence.html" class="nav-dropdown-link">Artificial Intelligence</a></li>
             <li><a href="path-cloud-computing.html" class="nav-dropdown-link">Cloud Computing</a></li>
@@ -137,10 +137,10 @@
 </section>
 
 <!-- ============ ARTICLE BODY ============ -->
-<section class="section" aria-labelledby="article-content">
+<section class="section">
   <div class="container">
     <div class="article-layout">
-      <article>
+      <article aria-labelledby="page-title">
         <div class="article-meta-bar" data-reveal>
           <span class="article-category-badge">Cloud Computing</span>
           <span>ROSE Tech Academy</span>
@@ -151,13 +151,13 @@
           <p>When you decide to learn cloud computing, one of the first questions you'll face is: which cloud platform should I learn? AWS, Azure, and Google Cloud each have passionate advocates, distinct strengths, and different certification ecosystems. Here's an honest, beginner-friendly comparison to help you decide where to invest your time.</p>
 
           <h2 id="market-share">Market Share and Employer Demand</h2>
-          <p>As of 2025, the cloud market breaks down roughly as follows:</p>
+          <p><a href="https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion">Synergy Research Group</a> estimated these shares of worldwide cloud infrastructure services revenue in the third quarter of 2026:</p>
           <ul>
-            <li><strong>AWS:</strong> the clear market leader, with about 31% market share.</li>
-            <li><strong>Microsoft Azure:</strong> rapidly growing and dominant in enterprise, with about 25% market share.</li>
-            <li><strong>Google Cloud:</strong> strong in AI/ML and data workloads, with about 11% market share.</li>
+            <li><strong>AWS:</strong> 26%.</li>
+            <li><strong>Microsoft Azure:</strong> 19%.</li>
+            <li><strong>Google Cloud:</strong> 16%.</li>
           </ul>
-          <p>This matters because job postings reflect market share. AWS skills appear in more job postings overall, but Azure skills are highly sought in regulated industries (government, healthcare, finance) that rely on Microsoft's enterprise ecosystem.</p>
+          <p>Global market share measures spending, not job openings. Compare listings in your region and industry to see which cloud skills employers ask for.</p>
 
           <div class="article-callout">
             <p><strong>Tip:</strong> Search for cloud roles in your target industry or city before choosing a platform. If local employers use Azure, Azure skills get you hired faster, even if AWS is globally larger.</p>
