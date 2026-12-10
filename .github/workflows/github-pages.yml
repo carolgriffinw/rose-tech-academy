@@ -31,6 +31,7 @@ jobs:
           test -d css
           test -d js
           test -d images
+          python3 .github/scripts/verify-sitemap.py
 
       - name: Configure GitHub Pages
         if: github.event_name != 'pull_request'

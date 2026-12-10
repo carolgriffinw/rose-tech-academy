@@ -1,5 +1,6 @@
 .DS_Store
 *.py
+!/.github/scripts/verify-sitemap.py
 __pycache__/
 *.pyc
 _snippets.py
